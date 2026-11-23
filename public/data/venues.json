@@ -219,5 +219,30 @@
       "event"
     ],
     "file": "data/dac-salen.json"
+  },
+  {
+    "id": "huset-kbh",
+    "name": "Huset KBH",
+    "area": "Indre By",
+    "address": "Rådhusstræde 13, 1466 København K",
+    "tags": [
+      "Musikcaféen",
+      "Xenon",
+      "koncerter",
+      "kulturhus"
+    ],
+    "file": "data/huset-kbh.json"
+  },
+  {
+    "id": "underwerket",
+    "name": "UnderWerket (KraftWerket)",
+    "area": "Valby",
+    "address": "Valgaardsvej 2, 2500 Valby",
+    "tags": [
+      "koncerter",
+      "kælderscene",
+      "kulturhus"
+    ],
+    "file": "data/underwerket.json"
   }
 ]

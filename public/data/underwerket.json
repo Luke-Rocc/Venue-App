@@ -1,0 +1,76 @@
+{
+  "id": "underwerket",
+  "name": "UnderWerket (KraftWerket)",
+  "city": "København",
+  "address": "Valgaardsvej 2, 2500 Valby",
+  "website": "https://kraftwerket.kk.dk",
+  "profile": "Lille kælderscene under kulturhuset KraftWerket i Valby. Betongulv, mursten og hvælvinger.",
+  "sources": {
+    "tech_spec_pdf": "https://kraftwerket.kk.dk/en/cultural-spaces/underwerket/tekniske-specifikationer",
+    "list": [
+      { "title": "UnderWerket technical specifications", "url": "https://kraftwerket.kk.dk/en/cultural-spaces/underwerket/tekniske-specifikationer" }
+    ]
+  },
+  "spec_version": "UnderWerket tekniske specifikationer (webside, udateret, hentet 2026-11-23)",
+  "rooms": [
+    {
+      "id": "underwerket",
+      "name": "UnderWerket",
+      "capacity": {
+        "standing": 120,
+        "seated": 40,
+        "note": "100 m²",
+        "source": "tech_spec_pdf"
+      },
+      "stage": {
+        "width_m": 4.0,
+        "depth_m": 2.8,
+        "height_m": 0.2,
+        "clearance_stage_to_ceiling_m": 2.1,
+        "note": "Spec skriver 2,8 x 4,0 m uden retning. Loftshøjde 2,1 m. Intet må hænges i riggen, eksternt lys skal stå på gulvet",
+        "source": "tech_spec_pdf"
+      },
+      "power": {
+        "circuits": ["230V / 10A enfaset"],
+        "source": "tech_spec_pdf"
+      },
+      "sound": {
+        "foh_console": "Midas M32R + DL32",
+        "pa": "Martin Audio Blackline F15+ på RCF-subs, BSS MiniDrive",
+        "monitors": "4x Yamaha DZR12",
+        "mics": "Shure Beta 91A/52A/57/58, SM57, SM58, PG81, Sennheiser e604",
+        "source": "tech_spec_pdf"
+      },
+      "lights": {
+        "console": "ChamSys QuickQ 20",
+        "rig": "Front: 2x Cameo TS40WW, 1x Q-Spot 40WW, 3x Root Par 6. Scene: 10x Cameo Studio Mini Par 7. Thunder Wash, Swefog hazer",
+        "source": "tech_spec_pdf"
+      },
+      "gear": {
+        "house_has": "Midas M32R, Martin Audio-anlæg, mikrofonpakke, backline (trommer, forstærkere, DJ-setup) og et lille LED-lysrig.",
+        "bring": [
+          {
+            "text": "Lave stativer og vidvinkel. Loftet er kun 2,1 m og scenen 2,8 x 4 m."
+          },
+          {
+            "text": "Lys på gulvstativer. Intet må hænges i riggen."
+          },
+          {
+            "text": "Lavt strømforbrug: kun 230V/10A enfaset. Brug batterier til kameraer og lys."
+          },
+          {
+            "text": "Optager og kabler til feed fra M32R.",
+            "inferred": "Optagemulighed står ikke i spec."
+          },
+          {
+            "text": "4G/5G til stream. Kun wifi KK-Public er nævnt.",
+            "needs": "livestream"
+          }
+        ],
+        "leave_home": "Store lyspakker og stativer der kræver højde. Der er ikke plads.",
+        "good_to_know": "Load-in ned ad trappen direkte fra Toftegårds Plads. Ingen gratis parkering. Ét fælles backstagerum uden toilet. Kontakt kraftwerket@kk.dk. Regler for filmning og lydgrænse står ikke i spec.",
+        "house_provides": []
+      }
+    }
+  ]
+}

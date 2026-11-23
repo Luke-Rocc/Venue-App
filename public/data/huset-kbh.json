@@ -1,0 +1,130 @@
+{
+  "id": "huset-kbh",
+  "name": "Huset KBH",
+  "city": "København",
+  "address": "Rådhusstræde 13, 1466 København K",
+  "website": "https://huset.kk.dk",
+  "profile": "Kommunalt kulturhus i Indre By med flere scener. Musikcaféen er koncertsal, Xenon er en black box med tribune.",
+  "sources": {
+    "musikcafeen": "https://huset.kk.dk/en/rent-a-venue/musikcafeen",
+    "xenon": "https://huset.kk.dk/en/rent-a-venue/xenon",
+    "info": "https://huset.kk.dk/en/about/contact/info-til-kulturpartnere-og-optaedende",
+    "list": [
+      { "title": "Musikcaféen (Huset KBH)", "url": "https://huset.kk.dk/en/rent-a-venue/musikcafeen" },
+      { "title": "Xenon (Huset KBH)", "url": "https://huset.kk.dk/en/rent-a-venue/xenon" },
+      { "title": "Info til kulturpartnere og optrædende", "url": "https://huset.kk.dk/en/about/contact/info-til-kulturpartnere-og-optaedende" }
+    ]
+  },
+  "spec_version": "Husets websider (udateret, hentet 2026-11-23)",
+  "rooms": [
+    {
+      "id": "musikcafeen",
+      "name": "Musikcaféen",
+      "capacity": {
+        "standing": 130,
+        "seated": 85,
+        "note": "Max 150 inkl. personale og kunstnere. Siddende 65-85. 3. sal",
+        "source": "musikcafeen"
+      },
+      "stage": {
+        "width_m": null,
+        "depth_m": null,
+        "clearance_stage_to_ceiling_m": null,
+        "note": "Scenemål står ikke på siden. Backdrop 6 m bred x 2,10 m høj. Lavt til loftet",
+        "source": "musikcafeen"
+      },
+      "sound": {
+        "foh_console": "Yamaha CL5 + Rio3224-D2",
+        "pa": "4x Meyer Sound ULTRA-X40 + 4x Meyer Sound 750-LFC",
+        "monitors": "4x Yamaha CZR-12 (+2x DZR-12 efter dag)",
+        "mics": "Fuld pakke: Sennheiser e900-serie, MD421, Shure SM57/58/Beta",
+        "source": "musikcafeen"
+      },
+      "lights": {
+        "console": "ChamSys QuickQ 20",
+        "rig": "9x Cameo TS 60 RGBW (bag og side), 4x Cameo TS 40 WW front, hazer. Ingen fast lystekniker",
+        "source": "musikcafeen"
+      },
+      "video": {
+        "note": "Ingen visuals som standard pga. lavt loft",
+        "source": "musikcafeen"
+      },
+      "gear": {
+        "house_has": "Yamaha CL5 med Rio-stagebox, Meyer Sound-anlæg, fuld mikrofonpakke, backline og LED-lys med ChamSys.",
+        "bring": [
+          {
+            "text": "Optager og kabler til feed fra CL5. Spørg teknikeren om Dante eller USB-optagelse.",
+            "inferred": "CL5 og Rio kører typisk Dante, men optagemulighed står ikke på siden."
+          },
+          {
+            "text": "Kompakte stativer og vidvinkel. Der er lavt til loftet og max 150 personer."
+          },
+          {
+            "text": "Hurtig lukker eller global shutter mod flimmer. Hele riggen er LED.",
+            "inferred": "Udledt af lampelisten."
+          },
+          {
+            "text": "Ekstra lys til frontoptagelser. Der er ingen lystekniker, og frontlyset er kun 4 spots.",
+            "inferred": "Udledt af lampelisten."
+          }
+        ],
+        "leave_home": "Mixer, PA og mikrofoner. Huset har dem.",
+        "good_to_know": "Ingen forstærket musik tirsdag-lørdag kl. 19-21 (stilletid). Husets tekniker er Nadeem (nadeem@huset-kbh.dk). Strøm, scenemål og regler for filmning står ikke på siden.",
+        "house_provides": []
+      }
+    },
+    {
+      "id": "xenon",
+      "name": "Xenon",
+      "capacity": {
+        "standing": 130,
+        "seated": 120,
+        "source": "xenon"
+      },
+      "stage": {
+        "width_m": null,
+        "depth_m": null,
+        "clearance_stage_to_ceiling_m": null,
+        "note": "Black box med tribune. Scenemål står ikke på siden",
+        "source": "xenon"
+      },
+      "sound": {
+        "foh_console": "Midas M32 + DL32",
+        "pa": "4x Meyer Sound ULTRA-X40 + 4x Meyer Sound 750-LFC",
+        "monitors": "6x Yamaha DSR112 (8 efter dag)",
+        "mics": "Afhænger af programmet",
+        "source": "xenon"
+      },
+      "lights": {
+        "console": "ChamSys QuickQ 30",
+        "rig": "4x Robe Spikie, 8x Cameo F2 FC LED-fresnel, 5x Cameo P2 FC, 2x Cameo TS 60, 2x Thunder Wash, hazer",
+        "source": "xenon"
+      },
+      "video": {
+        "projectors": "Epson EB-L400U (4500 lumen)",
+        "screen": "Varioclip-lærred 520 x 290 cm",
+        "source": "xenon"
+      },
+      "gear": {
+        "house_has": "Midas M32, Meyer Sound-anlæg, Yamaha C3-flygel, LED-rig med moving heads og fresneller samt projektor og lærred.",
+        "bring": [
+          {
+            "text": "Optager og kabler til feed fra M32. Spørg teknikeren om USB- eller multitrack-optagelse.",
+            "inferred": "Optagemulighed står ikke på siden."
+          },
+          {
+            "text": "Tele til stille positioner fra tribunen. Der er 120 siddepladser på tribune.",
+            "inferred": "Kamerapositioner er ikke beskrevet."
+          },
+          {
+            "text": "Hurtig lukker eller global shutter mod flimmer. Hele riggen er LED.",
+            "inferred": "Udledt af lampelisten."
+          }
+        ],
+        "leave_home": "Projektor og lærred. Huset har dem.",
+        "good_to_know": "Teknisk kontakt er Jonas Sejersbøl Kielland. Stilletid tirsdag-lørdag kl. 19-21 gælder hele huset. Strøm og regler for filmning står ikke på siden.",
+        "house_provides": []
+      }
+    }
+  ]
+}
