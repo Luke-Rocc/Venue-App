@@ -1,0 +1,75 @@
+{
+  "id": "loppen",
+  "name": "Loppen",
+  "city": "København",
+  "address": "Christiania, 1440 København K",
+  "website": "https://loppen.dk",
+  "profile": "Klassisk koncertsted i Loppebygningen på Christiania. Rock, jazz, verdensmusik og klub.",
+  "sources": {
+    "tech_spec_pdf": "https://loppen.dk/technicalspecifications",
+    "list": [
+      { "title": "Loppen technical specifications (opdateret 2026-11-04)", "url": "https://loppen.dk/technicalspecifications" },
+      { "title": "Loppen DMX Patch", "url": "https://loppen.dk/sites/default/files/Loppen%20Dmx%20Patch.pdf" }
+    ]
+  },
+  "spec_version": "Loppen technical specifications (webside ændret 2026-11-04, hentet 2026-11-30)",
+  "rooms": [
+    {
+      "id": "loppen",
+      "name": "Loppen",
+      "capacity": {
+        "standing": null,
+        "seated": null,
+        "note": "Kapacitet står ikke på tech-siden",
+        "source": "tech_spec_pdf"
+      },
+      "stage": {
+        "width_m": null,
+        "depth_m": null,
+        "clearance_stage_to_ceiling_m": null,
+        "note": "Scenemål står ikke på tech-siden (kun en stageview-PDF uden tekst)",
+        "source": "tech_spec_pdf"
+      },
+      "power": {
+        "circuits": ["3x 32A", "2x 16A", "1x 16A ekstra (yderligere 3x 16A efter aftale)"],
+        "source": "tech_spec_pdf"
+      },
+      "sound": {
+        "foh_console": "Midas HD96 + DL251",
+        "pa": "L-Acoustics: 4x ARCS Focus, 1x X12, 2x 108P, 4x SB18, LA4X",
+        "monitors": "3x L-Acoustics X12, 4x X8, drumfill 2x SB15P + 2x 112P",
+        "mics": "Shure SM57/58/Beta 91A/52A/PG81/SM94, Sennheiser 421/604, Røde NT1, AKG, Audix",
+        "note": "Gæste-catlinjer: 1x cat6a ethercon (lyd), 1x cat5e ethercon (lys/visuals), 30 m",
+        "source": "tech_spec_pdf"
+      },
+      "lights": {
+        "console": "Avolites Titan Mobile + Wing",
+        "rig": "Blandet: 6x PAR64 (500W), halogen-profiler og fresneller front, 4x GLP Impression X4S, 6x Martin Rush Par 2, 4x Stairville MH-X60, 4x Chauvet Par Hex 12, 4x ACME Flandina 12 varmhvid, hazer og fazer",
+        "source": "tech_spec_pdf"
+      },
+      "spl_limits": {
+        "leq15_dba": 103,
+        "source": "tech_spec_pdf"
+      },
+      "gear": {
+        "house_has": "Midas HD96, L-Acoustics-anlæg og monitorer, stor mikrofonpakke, Avolites-lys og DJ-setup. Ingen backline.",
+        "bring": [
+          {
+            "text": "Optager og cat6a-ethercon eller kabler til feed fra HD96. Aftal multitrack med Jens Back på forhånd.",
+            "inferred": "Huset har gæste-catlinjer, men optagemulighed er ikke beskrevet."
+          },
+          {
+            "text": "Indstil hvidbalancen manuelt. Riggen blander halogen (PAR64, fresneller) og LED."
+          },
+          {
+            "text": "Kompakt kit. Regn med at bære udstyret op ad trapper.",
+            "inferred": "Load-in står ikke i spec."
+          }
+        ],
+        "leave_home": "Mixer, PA og lys. Huset har det.",
+        "good_to_know": "Lydgrænse 103 dB(A) Leq 15 min. Teknisk kontakt Jens Back (jens@loppen.dk, +45 28140857). Kapacitet, scenemål og regler for filmning står ikke på tech-siden.",
+        "house_provides": []
+      }
+    }
+  ]
+}

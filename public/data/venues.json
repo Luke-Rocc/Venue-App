@@ -40,7 +40,13 @@
     "id": "loppen",
     "name": "Loppen",
     "area": "Christiania",
-    "tags": []
+    "tags": [
+      "rock",
+      "jazz",
+      "Christiania"
+    ],
+    "address": "Christiania, 1440 København K",
+    "file": "data/loppen.json"
   },
   {
     "id": "rust",
@@ -244,5 +250,29 @@
       "kulturhus"
     ],
     "file": "data/underwerket.json"
+  },
+  {
+    "id": "basement",
+    "name": "Basement",
+    "area": "Vesterbro",
+    "address": "Enghavevej 42, 1674 København V",
+    "capacity": 230,
+    "tags": [
+      "koncerter",
+      "nye navne"
+    ],
+    "file": "data/basement.json"
+  },
+  {
+    "id": "raahuset",
+    "name": "Råhuset (Onkel Dannys Plads)",
+    "area": "Vesterbro",
+    "address": "Onkel Dannys Plads, 1711 København V",
+    "capacity": 150,
+    "tags": [
+      "koncerter",
+      "black box"
+    ],
+    "file": "data/raahuset.json"
   }
 ]
