@@ -1,0 +1,63 @@
+{
+  "id": "montmartre",
+  "name": "Jazzhus Montmartre",
+  "city": "København",
+  "address": "Store Regnegade 19A, 1110 København K",
+  "website": "https://www.jazzhusmontmartre.dk",
+  "profile": "Legendarisk jazzklub i Indre By med 86 siddepladser og Steinway-flygel på scenen.",
+  "sources": {
+    "tech_spec_pdf": "https://www.jazzhusmontmartre.dk/techspecs",
+    "info": "https://jazzhusmontmartre.dk/en/infotilbands",
+    "list": [
+      { "title": "Jazzhus Montmartre tech specs", "url": "https://www.jazzhusmontmartre.dk/techspecs" },
+      { "title": "Info for bands", "url": "https://jazzhusmontmartre.dk/en/infotilbands" }
+    ]
+  },
+  "spec_version": "Tech specs og info til bands (websider, udateret, hentet 2026-12-07)",
+  "rooms": [
+    {
+      "id": "montmartre",
+      "name": "Jazzhus Montmartre",
+      "capacity": { "standing": null, "seated": 86, "note": "Max 86 siddende ifølge brandmyndigheden", "source": "info" },
+      "stage": {
+        "width_m": 5.7,
+        "depth_m": 3.05,
+        "height_m": 0.38,
+        "clearance_stage_to_ceiling_m": null,
+        "note": "Træscene. Steinway A-flygel (188 x 148 cm) står på scenen og kan flyttes, men ikke fjernes",
+        "source": "tech_spec_pdf"
+      },
+      "sound": {
+        "foh_console": "Yamaha QL5 + Rio3224-D2",
+        "pa": "2x L-Acoustics X12 + 2x Syva Low, LA4X",
+        "monitors": "6x L-Acoustics X8",
+        "mics": "DPA 4099 (4), DPA 4011 (2), DPA 2011 (2), DPA 2028, Shure Beta 52A/SM57/SM58/Beta 58A, Sennheiser e965 og 421",
+        "source": "tech_spec_pdf"
+      },
+      "gear": {
+        "house_has": "Yamaha QL5, L-Acoustics-anlæg, DPA-mikrofoner, Steinway A-flygel, kontrabas, Gretsch-trommesæt og forstærkere.",
+        "bring": [
+          {
+            "text": "Optager og kabler til feed fra QL5. Aftal Dante- eller multitrack-optagelse med lydmand Anders Wittorff.",
+            "inferred": "QL5 og Rio kører typisk Dante, men optagemulighed står ikke på siden."
+          },
+          {
+            "text": "Kompakte kameraer og korte stativer. Der er kun 86 pladser og tæt mellem bordene.",
+            "inferred": "Salens mål står ikke på siden."
+          },
+          {
+            "text": "Lysstærke objektiver eller lidt ekstra lys. Klubben har ingen lysliste.",
+            "inferred": "Lys står ikke i spec."
+          },
+          {
+            "text": "Lydløs lukker. Det er en siddende jazzklub, hvor publikum lytter.",
+            "inferred": "Typisk for jazzkoncerter."
+          }
+        ],
+        "leave_home": "Flygel, kontrabas og trommer. Huset har dem.",
+        "good_to_know": "Tre trin op fra gadeniveau og ingen elevator. Kun korte stop ved døren, parkér i Borgergade eller Adelgade. Get-in kl. 16, lydprøve 16:30-17:55, koncert kl. 20. Strøm, lys og regler for filmning står ikke på siden, så spørg på forhånd.",
+        "house_provides": []
+      }
+    }
+  ]
+}

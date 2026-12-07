@@ -1,0 +1,43 @@
+{
+  "id": "kb-hallen",
+  "name": "K.B. Hallen",
+  "city": "Frederiksberg",
+  "address": "Peter Bangs Vej 147, 2000 Frederiksberg",
+  "website": "https://kbhallen.dk",
+  "profile": "Stor søjlefri hal på 1.968 m² til koncerter og events med 250-4.500 gæster. Ingen fast lyd, lys eller video.",
+  "sources": {
+    "tech_spec_pdf": "https://kbhallen.dk/en/book/events/specs/",
+    "list": [
+      { "title": "K.B. Hallen specs", "url": "https://kbhallen.dk/en/book/events/specs/" },
+      { "title": "K.B. Hallen rent", "url": "https://kbhallen.dk/en/book/" }
+    ]
+  },
+  "spec_version": "K.B. Hallen specs (webside, udateret, hentet 2026-12-07)",
+  "rooms": [
+    {
+      "id": "hallen",
+      "name": "Hallen",
+      "capacity": { "standing": null, "seated": null, "note": "250 til 4.500 deltagere afhængigt af opstilling (stående og siddende ikke opdelt)", "source": "tech_spec_pdf" },
+      "stage": {
+        "width_m": null,
+        "depth_m": null,
+        "clearance_stage_to_ceiling_m": 16.8,
+        "note": "Ingen fast scene. Max højde 16,8 m i midten, 15,1 m 9 m fra midten, 14,2 m ved PA-position 11,5 m fra midten. Efterklang 1,5 sek.",
+        "source": "tech_spec_pdf"
+      },
+      "power": { "circuits": [], "note": "Strøm er med i lejen, men stik og ampere står ikke på siden", "source": "tech_spec_pdf" },
+      "gear": {
+        "house_has": "Kun en tom hal. Der er ingen fast lyd, lys eller video, så produktionen tager alt med.",
+        "bring": [
+          { "text": "Lang tele. Hallen er 1.968 m² og kan tage 4.500 mennesker." },
+          { "text": "Aftal lydfeed med produktionens lydfirma. Huset har ingen mixer.", "inferred": "Udledt af at der ikke er fast lydanlæg." },
+          { "text": "Hvidbalance og lysniveau efter produktionens lysdesign. Der er intet fast lys.", "inferred": "Udledt af at der ikke er fast lys." },
+          { "text": "Encoder og egen forbindelse eller aftal kablet net med huset.", "needs": "livestream", "inferred": "Internet står ikke på siden." }
+        ],
+        "leave_home": "Intet. Huset stiller ikke teknik til rådighed.",
+        "good_to_know": "Læsseport 3 m bred og 4 m høj i gadeniveau. Lydfirma må vælges frit efter aftale med K.B. Hallen. Kontakt info@kbhallen.dk om strøm, internet og regler for filmning.",
+        "house_provides": []
+      }
+    }
+  ]
+}

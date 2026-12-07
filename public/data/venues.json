@@ -107,7 +107,10 @@
     "area": "Indre By",
     "tags": [
       "jazz"
-    ]
+    ],
+    "address": "Store Regnegade 19A, 1110 København K",
+    "capacity": 86,
+    "file": "data/montmartre.json"
   },
   {
     "id": "ungdomshuset",
@@ -274,5 +277,18 @@
       "black box"
     ],
     "file": "data/raahuset.json"
+  },
+  {
+    "id": "kb-hallen",
+    "name": "K.B. Hallen",
+    "area": "Frederiksberg",
+    "address": "Peter Bangs Vej 147, 2000 Frederiksberg",
+    "capacity": 4500,
+    "tags": [
+      "arena",
+      "koncerter",
+      "events"
+    ],
+    "file": "data/kb-hallen.json"
   }
 ]
