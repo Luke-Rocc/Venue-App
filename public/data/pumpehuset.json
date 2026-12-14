@@ -15,8 +15,13 @@
       {
         "title": "Pumpehuset Tech Specs Sort Sal 2026",
         "url": "https://pumpehuset.dk/wp-content/uploads/Pumpehuset-Tech-Specs-SORT-SAL-2026.docx-1.pdf"
+      },
+      {
+        "title": "Pumpehuset Tech Specs Byhaven (opdateret 2026-03-31)",
+        "url": "https://pumpehuset.dk/tech-specs-byhaven/"
       }
-    ]
+    ],
+    "byhaven": "https://pumpehuset.dk/tech-specs-byhaven/"
   },
   "spec_version": "Tech Specs februar 2024 (Kran Sal) og november 2025 (Sort Sal) (hentet 2026-10-05)",
   "rooms": [
@@ -168,6 +173,71 @@
         "house_provides": [
           "led_light"
         ]
+      }
+    },
+    {
+      "id": "byhaven",
+      "name": "Byhaven (udendørs)",
+      "capacity": {
+        "standing": null,
+        "seated": null,
+        "note": "Kapacitet står ikke på siden",
+        "source": "byhaven"
+      },
+      "stage": {
+        "width_m": 5,
+        "depth_m": 3.9,
+        "height_m": 0.6,
+        "clearance_stage_to_ceiling_m": 2.2,
+        "note": "Højde 0,3-0,6 m. Frihøjde 2,2-2,4 m under tag. Ingen ophængspunkter",
+        "source": "byhaven"
+      },
+      "power": {
+        "circuits": [
+          "Scene: backline 10A enfaset",
+          "Gården: 2x CEE 16A 3-faset",
+          "Gården: 1x CEE 32A 3-faset"
+        ],
+        "source": "byhaven"
+      },
+      "sound": {
+        "foh_console": "Midas M32R + DL32",
+        "pa": "2x L-Acoustics X12 + KS21 pr. side, LA12X",
+        "monitors": "6x RCF KXM 20-A",
+        "mics": "Shure SM57/58/SM137/Beta 91A/52A, Sennheiser e604, 8 DI",
+        "note": "1 gæstelinje i cat7",
+        "source": "byhaven"
+      },
+      "lights": {
+        "console": "iPad-styret system uden ekstra programmering",
+        "rig": "6x Cameo Zenit P130 og pixelmappede LED-skilte på scenen og taget",
+        "source": "byhaven"
+      },
+      "gear": {
+        "house_has": "Midas M32R, L-Acoustics-anlæg, mikrofonpakke, enkelt LED-lys og strøm i gården.",
+        "bring": [
+          {
+            "text": "Lys til aftenoptagelser. Der er kun 6 LED-washes, og det kan ikke programmeres videre.",
+            "inferred": "Udledt af lampelisten."
+          },
+          {
+            "text": "Optager og cat-kabel til feed fra M32R via gæstelinjen.",
+            "inferred": "Optagemulighed er ikke beskrevet."
+          },
+          {
+            "text": "Regnslag til kameraer og kabler. Byhaven er udendørs.",
+            "inferred": "Udledt af at scenen er udendørs."
+          },
+          {
+            "text": "Lave stativer på scenen. Frihøjden er kun 2,2-2,4 m."
+          },
+          {
+            "text": "Adaptere til danske stik eller CEE 16/1. Andre stik skal I selv omsætte."
+          }
+        ],
+        "leave_home": "PA og mixer. Huset har dem.",
+        "good_to_know": "Ingen pyro, men CO2, cold sparks og konfetti er tilladt efter aftale. Lasere klasse 3B/4 kræver godkendelse fra flyvekontrollen udendørs. Kapacitet, lydgrænse og regler for filmning står ikke på siden.",
+        "house_provides": []
       }
     }
   ]

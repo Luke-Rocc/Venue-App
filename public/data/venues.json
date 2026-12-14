@@ -31,7 +31,11 @@
     "id": "pumpehuset",
     "name": "Pumpehuset",
     "area": "Indre By",
-    "tags": [],
+    "tags": [
+      "Byhaven",
+      "Kran Sal",
+      "Sort Sal"
+    ],
     "file": "data/pumpehuset.json",
     "address": "Studiestræde 52, 1554 København V",
     "capacity": 600
@@ -290,5 +294,18 @@
       "events"
     ],
     "file": "data/kb-hallen.json"
+  },
+  {
+    "id": "tivoli-glassalen",
+    "name": "Glassalen (Tivoli)",
+    "area": "Vesterbro",
+    "address": "Vesterbrogade 3, 1630 København V",
+    "capacity": 965,
+    "tags": [
+      "teater",
+      "koncerter",
+      "Tivoli"
+    ],
+    "file": "data/tivoli-glassalen.json"
   }
 ]

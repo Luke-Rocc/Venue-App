@@ -1,0 +1,59 @@
+{
+  "id": "tivoli-glassalen",
+  "name": "Glassalen (Tivoli)",
+  "city": "København",
+  "address": "Vesterbrogade 3, 1630 København V",
+  "website": "https://www.tivoli.dk",
+  "profile": "Teatersal med drejescene i Tivoli. Revy, koncerter og shows med op til 965 siddende.",
+  "sources": {
+    "tech_spec_pdf": "https://cdn.tivoli.dk/media/b5gl4obq/glassalen-fact-sheet-2020.pdf",
+    "organisers": "https://www.tivoli.dk/en/business/leasing/for-organisers",
+    "list": [
+      { "title": "Glassalen fact sheet 2020 (version 1)", "url": "https://cdn.tivoli.dk/media/b5gl4obq/glassalen-fact-sheet-2020.pdf" },
+      { "title": "Tivoli for organisers", "url": "https://www.tivoli.dk/en/business/leasing/for-organisers" }
+    ]
+  },
+  "spec_version": "Glassalen fact sheet version 1, 23. januar 2020 (hentet 2026-12-14). Ældre ark, så tjek udstyret med Tivoli",
+  "rooms": [
+    {
+      "id": "glassalen",
+      "name": "Glassalen",
+      "capacity": { "standing": null, "seated": 965, "note": "Plus 50 stående. Kan gøres mindre (665) med forhæng", "source": "tech_spec_pdf" },
+      "stage": {
+        "width_m": 12,
+        "depth_m": 9,
+        "height_m": 1.2,
+        "clearance_stage_to_ceiling_m": 4.1,
+        "note": "Dybde 9-10 m, frihøjde 4,1-4,6 m. Proscenium 11 x 4,3 m. Drejescene 4,8 m i diameter",
+        "source": "tech_spec_pdf"
+      },
+      "power": { "circuits": ["1x CEE 63A 3-faset scene højre", "1x CEE 16A 3-faset scene venstre"], "source": "tech_spec_pdf" },
+      "sound": {
+        "foh_console": "Midas M32R",
+        "pa": "L-Acoustics Kiva (L/R + center), Dv-Sub, 5XT fills, 8XT delays",
+        "monitors": "7x L-Acoustics 8XT, 1x 12XT",
+        "mics": "Efter aftale",
+        "note": "Multikabel 38/12 analog, 5x BNC koax og 4x ethercon mellem FOH og scene",
+        "source": "tech_spec_pdf"
+      },
+      "lights": {
+        "console": "grandMA2 Ultralight",
+        "rig": "Halogen: 24x PAR64, 28x Source Four, 24x ADB 1,2 kW fresnel, 2x Robert Juliat Manon følgespots. Moving lights kan lejes",
+        "source": "tech_spec_pdf"
+      },
+      "gear": {
+        "house_has": "Midas M32R, L-Acoustics Kiva, halogen-teaterlys med følgespots, drejescene, intercom og BNC-linjer til video.",
+        "bring": [
+          { "text": "Kameraer kan bruge husets BNC-linjer mellem FOH og scene. Medbring SDI-kabler og konvertere." },
+          { "text": "Indstil hvidbalancen til ca. 3200K. Riggen er halogen (PAR64, Source Four, fresneller)." , "inferred": "Udledt af lampelisten." },
+          { "text": "Lang tele fra salen. Der er 965 pladser." },
+          { "text": "Optager og kabler til feed fra M32R.", "inferred": "Optagemulighed står ikke i fact sheet." },
+          { "text": "Encoder og 4G/5G-backup. Kun trådløst internet er nævnt.", "needs": "livestream" }
+        ],
+        "leave_home": "Følgespots og basislys. Huset har dem.",
+        "good_to_know": "Kørsel ind via Køreporten, Tietgensgade 12, kun når haven er lukket (søn-tors 11-23, fre-lør 11-24), og bilerne skal ud senest 10:30. Load-in gennem salen og op ad en rampe. Fact sheet er fra 2020, og lydgrænse og regler for filmning står ikke i det.",
+        "house_provides": []
+      }
+    }
+  ]
+}
